@@ -30,3 +30,7 @@ document.body.appendChild(widget);
   </div>
 </body>
 ```
+
+Moar examples:
+ * [[DOM properties]]
+ * [[Observables]]
