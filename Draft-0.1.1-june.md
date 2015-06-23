@@ -30,3 +30,22 @@ var widget = new Fg('widget-name', {
   </div>
 </body>
 ```
+
+### Same widget in different places
+
+```javascript
+document.body.appendChild(widget);
+```
+
+```html
+<body>
+  <div>
+    <h1>My Title</h1>
+    <div class="content">Lorem hipsum...</div>
+  </div>
+  <div>
+    <h1>My Title</h1>
+    <div class="content">Lorem hipsum...</div>
+  </div>
+</body>
+```
