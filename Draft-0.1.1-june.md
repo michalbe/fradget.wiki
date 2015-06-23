@@ -51,3 +51,21 @@ document.body.appendChild(widget);
   </div>
 </body>
 ```
+
+### Data Bingings
+```javascript
+
+widget.data.h1 = 'New Title';
+```
+```html
+<body>
+  <div>
+    <h1>New Title</h1>
+    <div class="content">Lorem hipsum...</div>
+  </div>
+  <div>
+    <h1>New Title</h1>
+    <div class="content">Lorem hipsum...</div>
+  </div>
+</body>
+```
