@@ -2,6 +2,8 @@
 
 ## Basic usage
 
+### Create simple widget
+
 ```html
 <!-- index.html -->
 <body>
