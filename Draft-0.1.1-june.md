@@ -24,9 +24,9 @@ var widget = new F('widget', {
 ```html
 <!-- generated output -->
 <body>
-  <div class="container">
+  <div data-f="widget">
     <h1>My Title</h1>
-    <div>Lorem hipsum...</div>
+    <div class="content">Lorem hipsum...</div>
   </div>
 </body>
 ```
