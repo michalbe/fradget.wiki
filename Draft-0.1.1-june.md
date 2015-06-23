@@ -69,3 +69,47 @@ widget.data.h1 = 'New Title';
   </div>
 </body>
 ```
+
+### HTML attributes
+
+```html
+<!-- index.html -->
+<body>
+  <div data-fg="widget-name">
+    <input type="checkbox" class="agreed"></input>
+  </div>
+</body>
+```
+
+```javascript
+var widget = new Fg('widget-name', {
+  data: {
+    'input[type=checkbox]': 'My Checkbox',
+    'input|checked': false
+  }
+});
+```
+
+```html
+<!-- generated output -->
+<body>
+  <div>
+    <input type="checkbox" class="agreed" checked="false">My Checkbox</input>
+  </div>
+</body>
+```
+
+```javascript
+// data binding with attributes
+widget.data['input|checked'] = true;
+```
+
+```html
+<!-- generated output -->
+<body>
+  <div>
+    <h1>My Title</h1>
+    <input type="checkbox" class="agreed" checked="true">My Checkbox</input>
+  </div>
+</body>
+```
