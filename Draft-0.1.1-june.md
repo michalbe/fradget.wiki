@@ -5,7 +5,7 @@
 ```html
 <!-- index.html -->
 <body>
-  <div data-fg="widget">
+  <div data-fg="widget-name">
     <h1></h1>
     <div class="content"></div>
   </div>
@@ -13,7 +13,7 @@
 ```
 
 ```javascript
-var widget = new Fg('widget', {
+var widget = new Fg('widget-name', {
   data: {
     'h1': 'My Title',
     'div.content': 'Lorem hipsum...'
