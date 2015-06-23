@@ -3,22 +3,22 @@
 ## Basic usage
 
 ```html
-<!-- widget.html -->
-<div class="container">
-  <h1></h1>
-  <div></div>
-</div>
+<!-- index.html -->
+<body>
+  <div data-f="widget">
+    <h1></h1>
+    <div class="content"></div>
+  </div>
+</body>
 ```
 
 ```javascript
-var widget = new Fradget('widget.html', {
+var widget = new F('widget', {
   data: {
-    '.container h1': 'My Title',
-    '.container div': 'Lorem hipsum...'
+    'h1': 'My Title',
+    'div.content': 'Lorem hipsum...'
   }
 });
-
-document.body.appendChild(widget);
 ```
 
 ```html
@@ -26,11 +26,7 @@ document.body.appendChild(widget);
 <body>
   <div class="container">
     <h1>My Title</h1>
-    <div> Lorem hipsum... </div>
+    <div>Lorem hipsum...</div>
   </div>
 </body>
 ```
-
-Moar examples:
- * [[DOM properties]]
- * [[Observables]]
