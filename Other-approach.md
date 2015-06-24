@@ -55,7 +55,7 @@ widget.data.content.bindTo('div.content');
 ### Same widget in different places
 
 ```javascript
-document.body.appendChild(widget);
+document.body.appendChild(widget.element);
 ```
 
 ```html
