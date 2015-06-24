@@ -114,6 +114,18 @@ var widget = new Fg('widget-name', {
   }
 });
 ```
+or
+```javascript
+var widget = new Fg('widget-name', {
+  data: {
+    title:  'My Title',
+    checkboxStatus: false
+  }
+});
+
+widget.data.title.bindTo('h1');
+widget.data.content.bindToAttribute('input', 'checked');
+```
 
 ```html
 <!-- generated output -->
